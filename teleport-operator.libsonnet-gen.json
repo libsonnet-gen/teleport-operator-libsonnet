@@ -1,0 +1,10 @@
+{
+  "description": "teleport-operator jsonnet library",
+  "groups": "resources.teleport.dev",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/gravitational/teleport",
+    "crdPath": "examples/chart/teleport-cluster/charts/teleport-operator/operator-crds",
+    "versionLimit": 4
+  }
+}
